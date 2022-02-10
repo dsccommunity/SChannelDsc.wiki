@@ -4,13 +4,16 @@
 
 | Parameter | Attribute | DataType | Description | Allowed Values |
 | --- | --- | --- | --- | --- |
-| **Protocol** | Key | String |  |Multi-Protocol Unified Hello, PCT 1.0, SSL 2.0, SSL 3.0, TLS 1.0, TLS 1.1, TLS 1.2|
-| **IncludeClientSide** | Write | Boolean |  ||
-| **State** | Write | String |  |Enabled, Disabled, Default|
+| **Protocol** | Key | String | | `Multi-Protocol Unified Hello`, `PCT 1.0`, `SSL 2.0`, `SSL 3.0`, `TLS 1.0`, `TLS 1.1`, `TLS 1.2`, `TLS 1.3` |
+| **IncludeClientSide** | Write | Boolean | | |
+| **State** | Write | String | | `Enabled`, `Disabled`, `Default` |
 
 ## Description
 
 This resource is responsible for enabling or disabling protocols.
+
+**NOTE:**
+TLS 1.3 is only supported with Windows Server 2022 and later
 
 ## Examples
 

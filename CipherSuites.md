@@ -4,9 +4,9 @@
 
 | Parameter | Attribute | DataType | Description | Allowed Values |
 | --- | --- | --- | --- | --- |
-| **IsSingleInstance** | Key | String |  |Yes|
-| **CipherSuitesOrder** | Write | StringArray[] |  ||
-| **Ensure** | Write | String |  |Present, Absent|
+| **IsSingleInstance** | Key | String | | `Yes` |
+| **CipherSuitesOrder** | Write | StringArray[] | | |
+| **Ensure** | Write | String | | `Present`, `Absent` |
 
 ## Description
 

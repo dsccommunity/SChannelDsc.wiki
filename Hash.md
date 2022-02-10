@@ -4,8 +4,8 @@
 
 | Parameter | Attribute | DataType | Description | Allowed Values |
 | --- | --- | --- | --- | --- |
-| **Hash** | Key | String |  |MD5, SHA, SHA256, SHA384, SHA512|
-| **State** | Write | String |  |Enabled, Disabled, Default|
+| **Hash** | Key | String | | `MD5`, `SHA`, `SHA256`, `SHA384`, `SHA512` |
+| **State** | Write | String | | `Enabled`, `Disabled`, `Default` |
 
 ## Description
 

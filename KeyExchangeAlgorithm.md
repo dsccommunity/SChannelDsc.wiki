@@ -4,8 +4,8 @@
 
 | Parameter | Attribute | DataType | Description | Allowed Values |
 | --- | --- | --- | --- | --- |
-| **KeyExchangeAlgorithm** | Key | String |  |Diffie-Hellman, ECDH, PKCS|
-| **State** | Write | String |  |Enabled, Disabled, Default|
+| **KeyExchangeAlgorithm** | Key | String | | `Diffie-Hellman`, `ECDH`, `PKCS` |
+| **State** | Write | String | | `Enabled`, `Disabled`, `Default` |
 
 ## Description
 
