@@ -4,8 +4,9 @@
 
 | Parameter | Attribute | DataType | Description | Allowed Values |
 | --- | --- | --- | --- | --- |
-| **KeyExchangeAlgorithm** | Key | String | | `Diffie-Hellman`, `ECDH`, `PKCS` |
-| **State** | Write | String | | `Enabled`, `Disabled`, `Default` |
+| **KeyExchangeAlgorithm** | Key | String | Specifies the Key Exchange Algorithm to configure | `Diffie-Hellman`, `ECDH`, `PKCS` |
+| **State** | Write | String | Specifies the state of the specified Key Exchange Algorithm | `Enabled`, `Disabled`, `Default` |
+| **RebootWhenRequired** | Write | Boolean | Specifies if a reboot will be performed when required (Default: False) | |
 
 ## Description
 

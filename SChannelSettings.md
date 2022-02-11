@@ -11,6 +11,7 @@
 | **KerberosSupportedEncryptionType** | Write | StringArray[] | Specifies the supported Kerberos Encryption Types | `DES-CBC-CRC`, `DES-CBC-MD5`, `RC4-HMAC-MD5`, `AES128-HMAC-SHA1`, `AES256-HMAC-SHA1` |
 | **WinHttpDefaultSecureProtocols** | Write | StringArray[] | Specifies the WinHTTP Default Secure Protocols | `SSL2.0`, `SSL3.0`, `TLS1.0`, `TLS1.1`, `TLS1.2` |
 | **EnableFIPSAlgorithmPolicy** | Write | Boolean | Specifies if the FIPS Algorithm Policy is enabled | |
+| **RebootWhenRequired** | Write | Boolean | Specifies if a reboot will be performed when required (Default: False) | |
 
 ## Description
 

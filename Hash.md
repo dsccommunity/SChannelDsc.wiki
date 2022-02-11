@@ -4,8 +4,9 @@
 
 | Parameter | Attribute | DataType | Description | Allowed Values |
 | --- | --- | --- | --- | --- |
-| **Hash** | Key | String | | `MD5`, `SHA`, `SHA256`, `SHA384`, `SHA512` |
-| **State** | Write | String | | `Enabled`, `Disabled`, `Default` |
+| **Hash** | Key | String | Specifies the Hash to configure | `MD5`, `SHA`, `SHA256`, `SHA384`, `SHA512` |
+| **State** | Write | String | Specifies the state of the specified Hash | `Enabled`, `Disabled`, `Default` |
+| **RebootWhenRequired** | Write | Boolean | Specifies if a reboot will be performed when required (Default: False) | |
 
 ## Description
 

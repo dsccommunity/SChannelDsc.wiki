@@ -4,9 +4,10 @@
 
 | Parameter | Attribute | DataType | Description | Allowed Values |
 | --- | --- | --- | --- | --- |
-| **IsSingleInstance** | Key | String | | `Yes` |
-| **CipherSuitesOrder** | Write | StringArray[] | | |
-| **Ensure** | Write | String | | `Present`, `Absent` |
+| **IsSingleInstance** | Key | String | Required parameter to enforce the resource is only added once | `Yes` |
+| **CipherSuitesOrder** | Write | StringArray[] | Specifies which Cipher Suites should be configured on the server | |
+| **Ensure** | Write | String | Specifies if the specified Cipher Suites should be present or not | `Present`, `Absent` |
+| **RebootWhenRequired** | Write | Boolean | Specifies if a reboot will be performed when required (Default: False) | |
 
 ## Description
 
