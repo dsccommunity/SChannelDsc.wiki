@@ -1,17 +1,15 @@
-# SChannelSettings
-
 ## Parameters
 
 | Parameter | Attribute | DataType | Description | Allowed Values |
 | --- | --- | --- | --- | --- |
 | **IsSingleInstance** | Key | String | Specifies the resource is a single instance, the value must be 'Yes' | `Yes` |
-| **TLS12State** | Write | String | Specifies the state of TLS 1.2 for the .Net Framework 3.5 and 4.* | `Enabled`, `Disabled`, `Default` |
 | **DiffieHellmanMinClientKeySize** | Write | UInt32 | Minimum client key size for the Diffie-Hellman key exchange algorithm | `1024`, `2048`, `3072`, `4096` |
 | **DiffieHellmanMinServerKeySize** | Write | UInt32 | Minimum server key size for the Diffie-Hellman key exchange algorithm | `1024`, `2048`, `3072`, `4096` |
-| **KerberosSupportedEncryptionType** | Write | StringArray[] | Specifies the supported Kerberos Encryption Types | `DES-CBC-CRC`, `DES-CBC-MD5`, `RC4-HMAC-MD5`, `AES128-HMAC-SHA1`, `AES256-HMAC-SHA1` |
-| **WinHttpDefaultSecureProtocols** | Write | StringArray[] | Specifies the WinHTTP Default Secure Protocols | `SSL2.0`, `SSL3.0`, `TLS1.0`, `TLS1.1`, `TLS1.2` |
 | **EnableFIPSAlgorithmPolicy** | Write | Boolean | Specifies if the FIPS Algorithm Policy is enabled | |
+| **KerberosSupportedEncryptionType** | Write | StringArray[] | Specifies the supported Kerberos Encryption Types | `DES-CBC-CRC`, `DES-CBC-MD5`, `RC4-HMAC-MD5`, `AES128-HMAC-SHA1`, `AES256-HMAC-SHA1` |
 | **RebootWhenRequired** | Write | Boolean | Specifies if a reboot will be performed when required (Default: False) | |
+| **TLS12State** | Write | String | Specifies the state of TLS 1.2 for the .Net Framework 3.5 and 4.* | `Enabled`, `Disabled`, `Default` |
+| **WinHttpDefaultSecureProtocols** | Write | StringArray[] | Specifies the WinHTTP Default Secure Protocols | `SSL2.0`, `SSL3.0`, `TLS1.0`, `TLS1.1`, `TLS1.2` |
 
 ## Description
 
@@ -92,20 +90,22 @@ Secure Protocols.
 
 
 ```powershell
-    Configuration Example
+Configuration Example
+{
+    param ()
+
+    Import-DscResource -ModuleName SChannelDsc
+
+    node localhost
     {
-        param ()
-
-        Import-DscResource -ModuleName SChannelDsc
-
-        node localhost
+        SChannelSettings 'ConfigureWinHTTPProtocols'
         {
-            SChannelSettings 'ConfigureWinHTTPProtocols'
-            {
-                IsSingleInstance              = 'Yes'
-                WinHttpDefaultSecureProtocols = @("TLS1.1","TLS1.2")
-            }
+            IsSingleInstance              = 'Yes'
+            WinHttpDefaultSecureProtocols = @("TLS1.1", "TLS1.2")
         }
     }
+}
 ```
+
+
 

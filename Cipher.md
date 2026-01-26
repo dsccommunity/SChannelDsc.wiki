@@ -1,12 +1,10 @@
-# Cipher
-
 ## Parameters
 
 | Parameter | Attribute | DataType | Description | Allowed Values |
 | --- | --- | --- | --- | --- |
 | **Cipher** | Key | String | Specifies the Cipher to configure | `AES 128/128`, `AES 256/256`, `DES 56/56`, `NULL`, `RC2 128/128`, `RC2 40/128`, `RC2 56/128`, `RC4 128/128`, `RC4 40/128`, `RC4 56/128`, `RC4 64/128`, `Triple DES 168` |
-| **State** | Write | String | Specifies the state of the Cipher | `Enabled`, `Disabled`, `Default` |
 | **RebootWhenRequired** | Write | Boolean | Specifies if a reboot will be performed when required (Default: False) | |
+| **State** | Write | String | Specifies the state of the Cipher | `Enabled`, `Disabled`, `Default` |
 
 ## Description
 
@@ -69,20 +67,22 @@ This example shows how to reset the AES 128/128 cipher to the OS default.
 
 
 ```powershell
-    Configuration Example
-    {
-        param(
-        )
+Configuration Example
+{
+    param(
+    )
 
-        Import-DscResource -ModuleName SChannelDsc
+    Import-DscResource -ModuleName SChannelDsc
 
-        node localhost {
-            Cipher DisableAES128
-            {
-                Cipher = "AES 128/128"
-                State  = "Default"
-            }
+    node localhost {
+        Cipher DisableAES128
+        {
+            Cipher = "AES 128/128"
+            State  = "Default"
         }
     }
+}
 ```
+
+
 

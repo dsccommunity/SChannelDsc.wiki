@@ -1,12 +1,10 @@
-# Hash
-
 ## Parameters
 
 | Parameter | Attribute | DataType | Description | Allowed Values |
 | --- | --- | --- | --- | --- |
 | **Hash** | Key | String | Specifies the Hash to configure | `MD5`, `SHA`, `SHA256`, `SHA384`, `SHA512` |
-| **State** | Write | String | Specifies the state of the specified Hash | `Enabled`, `Disabled`, `Default` |
 | **RebootWhenRequired** | Write | Boolean | Specifies if a reboot will be performed when required (Default: False) | |
+| **State** | Write | String | Specifies the state of the specified Hash | `Enabled`, `Disabled`, `Default` |
 
 ## Description
 
@@ -21,21 +19,21 @@ This example shows how to enable the MD5 hash.
 
 
 ```powershell
-    Configuration Example
-    {
-        param(
-        )
+Configuration Example
+{
+    param(
+    )
 
-        Import-DscResource -ModuleName SChannelDsc
+    Import-DscResource -ModuleName SChannelDsc
 
-        node localhost {
-            Hash EnableMD5
-            {
-                Hash  = "MD5"
-                State = "Enabled"
-            }
+    node localhost {
+        Hash EnableMD5
+        {
+            Hash  = "MD5"
+            State = "Enabled"
         }
     }
+}
 ```
 
 ### Example 2
@@ -85,4 +83,6 @@ Configuration Example
     }
 }
 ```
+
+
 

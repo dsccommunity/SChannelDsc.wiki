@@ -1,9 +1,10 @@
-# SChannelDsc Module
- 
-- _[Home](Home)_
-- _[Cipher](Cipher)_
-- _[CipherSuites](CipherSuites)_
-- _[Hash](Hash)_
-- _[KeyExchangeAlgorithm](KeyExchangeAlgorithm)_
-- _[Protocol](Protocol)_
-- _[SChannelSettings](SChannelSettings)_
+﻿[Home](Home)
+
+### Resources
+
+- [Cipher](Cipher)
+- [CipherSuites](CipherSuites)
+- [Hash](Hash)
+- [KeyExchangeAlgorithm](KeyExchangeAlgorithm)
+- [Protocol](Protocol)
+- [SChannelSettings](SChannelSettings)
