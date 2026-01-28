@@ -25,16 +25,15 @@ This example shows how to enable the SSL v3.0 protocol.
 ```powershell
 Configuration Example
 {
-    param(
-    )
+    param ()
 
     Import-DscResource -ModuleName SChannelDsc
 
     node localhost {
         Protocol EnableSSLv3
         {
-            Protocol = "SSL 3.0"
-            State    = "Enabled"
+            Protocol = 'SSL 3.0'
+            State    = 'Enabled'
         }
     }
 }
@@ -49,16 +48,15 @@ This example shows how to disable the SSL v3.0 protocol.
 ```powershell
 Configuration Example
 {
-    param(
-    )
+    param ()
 
     Import-DscResource -ModuleName SChannelDsc
 
     node localhost {
         Protocol DisableSSLv3
         {
-            Protocol = "SSL 3.0"
-            State    = "Disabled"
+            Protocol = 'SSL 3.0'
+            State    = 'Disabled'
         }
     }
 }
@@ -74,17 +72,16 @@ including the client side configuration (outbound).
 ```powershell
 Configuration Example
 {
-    param(
-    )
+    param ()
 
     Import-DscResource -ModuleName SChannelDsc
 
     node localhost {
         Protocol EnableSSLv3
         {
-            Protocol          = "SSL 3.0"
+            Protocol          = 'SSL 3.0'
             IncludeClientSide = $true
-            State             = "Enabled"
+            State             = 'Enabled'
         }
     }
 }
@@ -99,16 +96,15 @@ This example shows how to reset the SSL v3.0 protocol to the OS default.
 ```powershell
 Configuration Example
 {
-    param(
-    )
+    param ()
 
     Import-DscResource -ModuleName SChannelDsc
 
     node localhost {
         Protocol DisableSSLv3
         {
-            Protocol = "SSL 3.0"
-            State    = "Default"
+            Protocol = 'SSL 3.0'
+            State    = 'Default'
         }
     }
 }

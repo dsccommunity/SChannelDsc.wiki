@@ -21,16 +21,15 @@ This example shows how to enable the MD5 hash.
 ```powershell
 Configuration Example
 {
-    param(
-    )
+    param ()
 
     Import-DscResource -ModuleName SChannelDsc
 
     node localhost {
         Hash EnableMD5
         {
-            Hash  = "MD5"
-            State = "Enabled"
+            Hash  = 'MD5'
+            State = 'Enabled'
         }
     }
 }
@@ -45,16 +44,15 @@ This example shows how to disable the MD5 hash.
 ```powershell
 Configuration Example
 {
-    param(
-    )
+    param ()
 
     Import-DscResource -ModuleName SChannelDsc
 
     node localhost {
         Hash DisableMD5
         {
-            Hash  = "MD5"
-            State = "Disabled"
+            Hash  = 'MD5'
+            State = 'Disabled'
         }
     }
 }
@@ -69,16 +67,15 @@ This example shows how to reset the MD5 hash to the OS default.
 ```powershell
 Configuration Example
 {
-    param(
-    )
+    param ()
 
     Import-DscResource -ModuleName SChannelDsc
 
     node localhost {
         Hash DisableMD5
         {
-            Hash  = "MD5"
-            State = "Default"
+            Hash  = 'MD5'
+            State = 'Default'
         }
     }
 }

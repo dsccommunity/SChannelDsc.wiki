@@ -21,16 +21,15 @@ This example shows how to enable the ECDH key exchange algorithm.
 ```powershell
 Configuration Example
 {
-    param(
-    )
+    param ()
 
     Import-DscResource -ModuleName SChannelDsc
 
     node localhost {
         KeyExchangeAlgorithm EnableECDH
         {
-            KeyExchangeAlgorithm = "ECDH"
-            State                = "Enabled"
+            KeyExchangeAlgorithm = 'ECDH'
+            State                = 'Enabled'
         }
     }
 }
@@ -45,16 +44,15 @@ This example shows how to disable the ECDH key exchange algorithm.
 ```powershell
 Configuration Example
 {
-    param(
-    )
+    param ()
 
     Import-DscResource -ModuleName SChannelDsc
 
     node localhost {
         KeyExchangeAlgorithm DisableECDH
         {
-            KeyExchangeAlgorithm = "ECDH"
-            State                = "Disabled"
+            KeyExchangeAlgorithm = 'ECDH'
+            State                = 'Disabled'
         }
     }
 }
@@ -69,16 +67,15 @@ This example shows how to reset the ECDH key exchange algorithm to the OS defaul
 ```powershell
 Configuration Example
 {
-    param(
-    )
+    param ()
 
     Import-DscResource -ModuleName SChannelDsc
 
     node localhost {
         KeyExchangeAlgorithm DisableECDH
         {
-            KeyExchangeAlgorithm = "ECDH"
-            State                = "Default"
+            KeyExchangeAlgorithm = 'ECDH'
+            State                = 'Default'
         }
     }
 }

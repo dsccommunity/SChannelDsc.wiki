@@ -19,21 +19,20 @@ This example shows how to enable the AES 128/128 hash.
 
 
 ```powershell
-    Configuration Example
-    {
-        param(
-        )
+Configuration Example
+{
+    param ()
 
-        Import-DscResource -ModuleName SChannelDsc
+    Import-DscResource -ModuleName SChannelDsc
 
-        node localhost {
-            Cipher EnableAES128
-            {
-                Cipher = "AES 128/128"
-                State  = "Enabled"
-            }
+    node localhost {
+        Cipher EnableAES128
+        {
+            Cipher = 'AES 128/128'
+            State  = 'Enabled'
         }
     }
+}
 ```
 
 ### Example 2
@@ -43,21 +42,20 @@ This example shows how to disable the AES 128/128 hash.
 
 
 ```powershell
-    Configuration Example
-    {
-        param(
-        )
+Configuration Example
+{
+    param ()
 
-        Import-DscResource -ModuleName SChannelDsc
+    Import-DscResource -ModuleName SChannelDsc
 
-        node localhost {
-            Cipher DisableAES128
-            {
-                Cipher = "AES 128/128"
-                State  = "Disabled"
-            }
+    node localhost {
+        Cipher DisableAES128
+        {
+            Cipher = 'AES 128/128'
+            State  = 'Disabled'
         }
     }
+}
 ```
 
 ### Example 3
@@ -69,16 +67,15 @@ This example shows how to reset the AES 128/128 cipher to the OS default.
 ```powershell
 Configuration Example
 {
-    param(
-    )
+    param ()
 
     Import-DscResource -ModuleName SChannelDsc
 
     node localhost {
         Cipher DisableAES128
         {
-            Cipher = "AES 128/128"
-            State  = "Default"
+            Cipher = 'AES 128/128'
+            State  = 'Default'
         }
     }
 }
