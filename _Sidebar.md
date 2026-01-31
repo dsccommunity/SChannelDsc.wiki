@@ -6,6 +6,7 @@
 - [Disable-TlsProtocol](Disable‑TlsProtocol)
 - [Enable-TlsProtocol](Enable‑TlsProtocol)
 - [Get-TlsProtocol](Get‑TlsProtocol)
+- [Reset-TlsProtocol](Reset‑TlsProtocol)
 - [Test-TlsNegotiation](Test‑TlsNegotiation)
 - [Test-TlsProtocol](Test‑TlsProtocol)
 
