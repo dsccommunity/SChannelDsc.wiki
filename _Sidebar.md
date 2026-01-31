@@ -17,4 +17,3 @@
 - [KeyExchangeAlgorithm](KeyExchangeAlgorithm)
 - [Protocol](Protocol)
 - [SChannelSettings](SChannelSettings)
-
