@@ -4,7 +4,7 @@ Tests if specified TLS/SSL protocols are enabled on the local machine.
 ## SYNTAX
 
 ```
-Test-TlsProtocol [-Protocol] <SslProtocols[]> [-Client] [-Disabled] 
+Test-TlsProtocol [-Protocol] <SChannelSslProtocols[]> [-Client] [-Disabled]
  [<CommonParameters>]
 ```
 
@@ -93,14 +93,14 @@ Accept wildcard characters: False
 ### -Protocol
 One or more protocol names to check.
 Accepts values from the
-`[System.Security.Authentication.SslProtocols]` enum such as `Ssl2`,
-`Ssl3`, `Tls`, `Tls11`, `Tls12`, `Tls13`.
+`[SChannelSslProtocols]` enum such as `Ssl2`,
+`Ssl3`, `Tls`, `Tls11`, `Tls12`, `Tls13`, `Dtls1`, `Dtls12`.
 
 ```yaml
-Type: SslProtocols[]
+Type: SChannelSslProtocols[]
 Parameter Sets: (All)
 Aliases:
-Accepted values: None, Ssl2, Ssl3, Tls, Default, Tls11, Tls12, Tls13
+Accepted values: Ssl2, Ssl3, Tls, Tls11, Tls12, Tls13, DTls1, DTls12
 
 Required: True
 Position: 1

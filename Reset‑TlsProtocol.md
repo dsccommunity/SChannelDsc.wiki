@@ -4,7 +4,7 @@ Resets specified TLS/SSL protocols by removing SCHANNEL registry keys.
 ## SYNTAX
 
 ```
-Reset-TlsProtocol [[-Protocol] <SslProtocols[]>] [-Client] [-Force] 
+Reset-TlsProtocol [[-Protocol] <SChannelSslProtocols[]>] [-Client] [-Force]
  [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
@@ -104,16 +104,16 @@ Accept wildcard characters: False
 ### -Protocol
 One or more protocol names to reset.
 Accepts values from the
-`[System.Security.Authentication.SslProtocols]` enum such as `Ssl2`,
-`Ssl3`, `Tls`, `Tls11`, `Tls12`, `Tls13`.
+`[SChannelSslProtocols]` enum such as `Ssl2`,
+`Ssl3`, `Tls`, `Tls11`, `Tls12`, `Tls13`, `Dtls1`, `Dtls12`.
 If not specified, all
 supported protocols are reset.
 
 ```yaml
-Type: SslProtocols[]
+Type: SChannelSslProtocols[]
 Parameter Sets: (All)
 Aliases:
-Accepted values: None, Ssl2, Ssl3, Tls, Default, Tls11, Tls12, Tls13
+Accepted values: Ssl2, Ssl3, Tls, Tls11, Tls12, Tls13, DTls1, DTls12
 
 Required: False
 Position: 1

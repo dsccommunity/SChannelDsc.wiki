@@ -4,7 +4,7 @@ Returns configured SCHANNEL protocol settings for Server or Client.
 ## SYNTAX
 
 ```
-Get-TlsProtocol [[-Protocol] <SslProtocols[]>] [-Client] 
+Get-TlsProtocol [[-Protocol] <SChannelSslProtocols[]>] [-Client] 
  [<CommonParameters>]
 ```
 
@@ -68,16 +68,16 @@ Accept wildcard characters: False
 ### -Protocol
 One or more protocol names.
 Accepts values from the
-`[System.Security.Authentication.SslProtocols]` enum such as `Ssl2`,
-`Ssl3`, `Tls`, `Tls11`, `Tls12`, `Tls13`.
+`[SChannelSslProtocols]` enum such as `Ssl2`,
+`Ssl3`, `Tls`, `Tls11`, `Tls12`, `Tls13`, `Dtls1`, `Dtls12`.
 If not specified, all
 supported protocols are returned.
 
 ```yaml
-Type: SslProtocols[]
+Type: SChannelSslProtocols[]
 Parameter Sets: (All)
 Aliases:
-Accepted values: None, Ssl2, Ssl3, Tls, Default, Tls11, Tls12, Tls13
+Accepted values: Ssl2, Ssl3, Tls, Tls11, Tls12, Tls13, DTls1, DTls12
 
 Required: False
 Position: 1
