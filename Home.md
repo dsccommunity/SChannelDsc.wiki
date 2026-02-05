@@ -1,6 +1,6 @@
 ## Welcome to the SChannelDsc wiki!
 
-<sup>*SChannelDsc v1.6.0-preview0004*</sup>
+<sup>*SChannelDsc v1.6.0-preview0005*</sup>
 
 Here you will find all the information you need to make use of the SChannel DSC resources, including details of the resources that are available, current capabilities and known issues.
 
