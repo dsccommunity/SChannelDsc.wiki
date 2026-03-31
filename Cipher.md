@@ -25,7 +25,8 @@ Configuration Example
 
     Import-DscResource -ModuleName SChannelDsc
 
-    node localhost {
+    node localhost
+    {
         Cipher EnableAES128
         {
             Cipher = 'AES 128/128'
@@ -48,7 +49,8 @@ Configuration Example
 
     Import-DscResource -ModuleName SChannelDsc
 
-    node localhost {
+    node localhost
+    {
         Cipher DisableAES128
         {
             Cipher = 'AES 128/128'
@@ -71,7 +73,8 @@ Configuration Example
 
     Import-DscResource -ModuleName SChannelDsc
 
-    node localhost {
+    node localhost
+    {
         Cipher DisableAES128
         {
             Cipher = 'AES 128/128'

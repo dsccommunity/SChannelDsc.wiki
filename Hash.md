@@ -25,7 +25,8 @@ Configuration Example
 
     Import-DscResource -ModuleName SChannelDsc
 
-    node localhost {
+    node localhost
+    {
         Hash EnableMD5
         {
             Hash  = 'MD5'
@@ -48,7 +49,8 @@ Configuration Example
 
     Import-DscResource -ModuleName SChannelDsc
 
-    node localhost {
+    node localhost
+    {
         Hash DisableMD5
         {
             Hash  = 'MD5'
@@ -71,7 +73,8 @@ Configuration Example
 
     Import-DscResource -ModuleName SChannelDsc
 
-    node localhost {
+    node localhost
+    {
         Hash DisableMD5
         {
             Hash  = 'MD5'

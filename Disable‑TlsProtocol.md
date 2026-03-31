@@ -4,7 +4,7 @@ Disables specified TLS/SSL protocols by writing SCHANNEL registry values.
 ## SYNTAX
 
 ```
-Disable-TlsProtocol [-Protocol] <SChannelSslProtocols[]> [-Client] [-SetDisabledByDefault] [-Force]
+Disable-TlsProtocol [-Protocol] <SChannelSslProtocols> [-Client] [-SetDisabledByDefault] [-Force]
  [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
@@ -93,7 +93,7 @@ Accepts values from the
 `Ssl3`, `Tls`, `Tls11`, `Tls12`, `Tls13`, `Dtls1`, `Dtls12`.
 
 ```yaml
-Type: SChannelSslProtocols[]
+Type: SChannelSslProtocols
 Parameter Sets: (All)
 Aliases:
 Accepted values: Ssl2, Ssl3, Tls, Tls11, Tls12, Tls13, DTls1, DTls12

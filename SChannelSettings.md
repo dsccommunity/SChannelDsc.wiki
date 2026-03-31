@@ -37,24 +37,24 @@ This example shows how to configure SChannel.
 
 
 ```powershell
-    Configuration Example
+Configuration Example
+{
+    param ()
+
+    Import-DscResource -ModuleName SChannelDsc
+
+    node localhost
     {
-        param ()
-
-        Import-DscResource -ModuleName SChannelDsc
-
-        node localhost
+        SChannelSettings 'ConfigureSChannel'
         {
-            SChannelSettings 'ConfigureSChannel'
-            {
-                IsSingleInstance                = 'Yes'
-                TLS12State                      = 'Enabled'
-                DiffieHellmanMinClientKeySize   = 4096
-                DiffieHellmanMinServerKeySize   = 4096
-                EnableFIPSAlgorithmPolicy       = $false
-            }
+            IsSingleInstance              = 'Yes'
+            TLS12State                    = 'Enabled'
+            DiffieHellmanMinClientKeySize = 4096
+            DiffieHellmanMinServerKeySize = 4096
+            EnableFIPSAlgorithmPolicy     = $false
         }
     }
+}
 ```
 
 ### Example 2

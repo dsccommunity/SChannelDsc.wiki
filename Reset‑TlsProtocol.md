@@ -4,7 +4,7 @@ Resets specified TLS/SSL protocols by removing SCHANNEL registry keys.
 ## SYNTAX
 
 ```
-Reset-TlsProtocol [[-Protocol] <SChannelSslProtocols[]>] [-Client] [-Force]
+Reset-TlsProtocol [[-Protocol] <SChannelSslProtocols>] [-Client] [-Force] 
  [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
@@ -110,7 +110,7 @@ If not specified, all
 supported protocols are reset.
 
 ```yaml
-Type: SChannelSslProtocols[]
+Type: SChannelSslProtocols
 Parameter Sets: (All)
 Aliases:
 Accepted values: Ssl2, Ssl3, Tls, Tls11, Tls12, Tls13, DTls1, DTls12

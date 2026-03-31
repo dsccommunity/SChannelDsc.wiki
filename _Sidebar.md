@@ -16,5 +16,6 @@
 - [CipherSuites](CipherSuites)
 - [Hash](Hash)
 - [KeyExchangeAlgorithm](KeyExchangeAlgorithm)
-- [Protocol](Protocol)
+- [SChannelProtocolClient](SChannelProtocolClient)
+- [SChannelProtocolServer](SChannelProtocolServer)
 - [SChannelSettings](SChannelSettings)

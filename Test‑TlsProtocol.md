@@ -4,7 +4,7 @@ Tests if specified TLS/SSL protocols are enabled on the local machine.
 ## SYNTAX
 
 ```
-Test-TlsProtocol [-Protocol] <SChannelSslProtocols[]> [-Client] [-Disabled]
+Test-TlsProtocol [-Protocol] <SChannelSslProtocols> [-Client] [-Disabled] 
  [<CommonParameters>]
 ```
 
@@ -97,7 +97,7 @@ Accepts values from the
 `Ssl3`, `Tls`, `Tls11`, `Tls12`, `Tls13`, `Dtls1`, `Dtls12`.
 
 ```yaml
-Type: SChannelSslProtocols[]
+Type: SChannelSslProtocols
 Parameter Sets: (All)
 Aliases:
 Accepted values: Ssl2, Ssl3, Tls, Tls11, Tls12, Tls13, DTls1, DTls12

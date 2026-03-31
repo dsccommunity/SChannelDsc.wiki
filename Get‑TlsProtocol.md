@@ -4,7 +4,7 @@ Returns configured SCHANNEL protocol settings for Server or Client.
 ## SYNTAX
 
 ```
-Get-TlsProtocol [[-Protocol] <SChannelSslProtocols[]>] [-Client] 
+Get-TlsProtocol [[-Protocol] <SChannelSslProtocols>] [-Client] 
  [<CommonParameters>]
 ```
 
@@ -74,7 +74,7 @@ If not specified, all
 supported protocols are returned.
 
 ```yaml
-Type: SChannelSslProtocols[]
+Type: SChannelSslProtocols
 Parameter Sets: (All)
 Aliases:
 Accepted values: Ssl2, Ssl3, Tls, Tls11, Tls12, Tls13, DTls1, DTls12

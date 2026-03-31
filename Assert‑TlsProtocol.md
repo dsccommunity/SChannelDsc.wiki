@@ -4,7 +4,7 @@ Asserts that the specified TLS/SSL protocols are enabled or disabled.
 ## SYNTAX
 
 ```
-Assert-TlsProtocol [-Protocol] <SChannelSslProtocols[]> [-Client] [-Disabled]
+Assert-TlsProtocol [-Protocol] <SChannelSslProtocols> [-Client] [-Disabled]
  [<CommonParameters>]
 ```
 
@@ -95,7 +95,7 @@ Accepts values from the
 `Ssl3`, `Tls`, `Tls11`, `Tls12`, `Tls13`, `Dtls1`, `Dtls12`.
 
 ```yaml
-Type: SChannelSslProtocols[]
+Type: SChannelSslProtocols
 Parameter Sets: (All)
 Aliases:
 Accepted values: Ssl2, Ssl3, Tls, Tls11, Tls12, Tls13, DTls1, DTls12
